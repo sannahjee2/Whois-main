@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Whois": {
+      "commandName": "Project",
+      "commandLineArgs": " "
+    }
+  }
+}
